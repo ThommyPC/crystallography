@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ST2072211 ผลิกศาสตร์ (Crystallography)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f7fb; --card:#ffffff; --ink:#1d2433; --muted:#5b6475; --line:#e3e6ee;
+    --u1:#2f5bd3; --u2:#0f8b8d; --u3:#7a4cc2; --u4:#c2552e; --u5:#2e8540;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Sarabun",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:17px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  header{background:linear-gradient(135deg,#1c2f6b,#2f5bd3);color:#fff;padding:48px 0 40px}
+  header .code{opacity:.85;font-weight:600;letter-spacing:.5px}
+  header h1{margin:4px 0 8px;font-size:2.1rem;line-height:1.25}
+  header p{margin:0;max-width:760px;opacity:.92}
+
+  main{padding:36px 0 16px}
+  h2{font-size:1.5rem;margin:0 0 6px}
+  .lead{color:var(--muted);margin:0 0 22px}
+
+  .units{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
+  .unit{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+  .unit:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(20,30,60,.08)}
+  .unit .bar{height:6px;background:var(--c)}
+  .unit .body{padding:20px 22px 6px;flex:1}
+  .unit .num{font-weight:700;color:var(--c);font-size:.95rem}
+  .unit h3{margin:2px 0 10px;font-size:1.25rem;line-height:1.35}
+  .unit p{margin:0;color:var(--muted);font-size:.98rem}
+  .unit .go{display:block;margin:16px 22px 20px;text-align:center;padding:10px;border-radius:10px;background:var(--c);color:#fff;text-decoration:none;font-weight:600}
+  .unit .go:hover{filter:brightness(1.08)}
+
+  footer{margin-top:32px;padding:24px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+  @media (max-width:600px){header h1{font-size:1.6rem}body{font-size:16px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="code">ST2072211</div>
+    <h1>ผลิกศาสตร์ (Crystallography)</h1>
+    <p>วิชานี้เริ่มจากการจัดเรียงอะตอมในผลึก ต่อด้วยเรขาคณิตและสมมาตรของผลึก จากนั้นเรียนว่ารังสีเอกซ์เลี้ยวเบนจากผลึกอย่างไร และจบด้วยการใช้ข้อมูลการเลี้ยวเบนบอกโครงสร้างของวัสดุจริง</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>หน่วยการเรียนรู้</h2>
+  <p class="lead">เลือกหน่วยเพื่อเข้าสู่เนื้อหา</p>
+
+  <div class="units">
+
+    <article class="unit" style="--c:var(--u1)">
+      <div class="bar"></div>
+      <div class="body">
+        <div class="num">หน่วยที่ 1</div>
+        <h3>โครงสร้างผลึก</h3>
+        <p>อะตอมในของแข็งจัดเรียงตัวเป็นผลึกได้อย่างไร และการจัดเรียงนั้นเกี่ยวกับความแข็งแรงและความหนาแน่นของวัสดุอย่างไร หน่วยนี้แนะนำแลตทิซ หน่วยเซลล์ ระบบผลึก 7 ระบบ และโครงสร้างของโลหะที่พบบ่อย เช่น BCC, FCC และ HCP</p>
+      </div>
+      <a class="go" href="unit1.html">เข้าสู่หน่วยที่ 1 →</a>
+    </article>
+
+    <article class="unit" style="--c:var(--u2)">
+      <div class="bar"></div>
+      <div class="body">
+        <div class="num">หน่วยที่ 2</div>
+        <h3>เรขาคณิตแลตทิซ</h3>
+        <p>ภาษาที่นักผลึกศาสตร์ใช้บอกตำแหน่ง ทิศทาง และระนาบในผลึก หน่วยนี้ฝึกเขียนดัชนีมิลเลอร์ หาระยะห่างระหว่างระนาบ และรู้จักแลตทิซส่วนกลับ ซึ่งเป็นพื้นฐานของการเลี้ยวเบนรังสีเอกซ์ในหน่วยถัดไป</p>
+      </div>
+      <a class="go" href="unit2.html">เข้าสู่หน่วยที่ 2 →</a>
+    </article>
+
+    <article class="unit" style="--c:var(--u3)">
+      <div class="bar"></div>
+      <div class="body">
+        <div class="num">หน่วยที่ 3</div>
+        <h3>สมมาตร กลุ่มจุด กลุ่มปริภูมิ และสมบัติวัสดุ</h3>
+        <p>ผลึกแต่ละชนิดมีสมมาตรเฉพาะตัว และสมมาตรนี้กำหนดสมบัติหลายอย่างของวัสดุ หน่วยนี้แนะนำการดำเนินการสมมาตร กลุ่มจุด แลตทิซบราเว และกลุ่มปริภูมิ แล้วเชื่อมโยงไปยังสมบัติเชิงกล ไฟฟ้า และแสง</p>
+      </div>
+      <a class="go" href="unit3.html">เข้าสู่หน่วยที่ 3 →</a>
+    </article>
+
+    <article class="unit" style="--c:var(--u4)">
+      <div class="bar"></div>
+      <div class="body">
+        <div class="num">หน่วยที่ 4</div>
+        <h3>ทฤษฎีการเลี้ยวเบนของรังสีเอกซ์</h3>
+        <p>เรามองเห็นการจัดเรียงอะตอมที่เล็กมากได้ด้วยรังสีเอกซ์ หน่วยนี้อธิบายกฎของแบรกก์ ทรงกลมของเอวาลด์ แฟกเตอร์โครงสร้าง และเทคนิคการเลี้ยวเบนแบบต่าง ๆ ซึ่งบอกว่าทำไมพีคจึงปรากฏที่มุมนั้นและมีความเข้มเท่านั้น</p>
+      </div>
+      <a class="go" href="unit4.html">เข้าสู่หน่วยที่ 4 →</a>
+    </article>
+
+    <article class="unit" style="--c:var(--u5)">
+      <div class="bar"></div>
+      <div class="body">
+        <div class="num">หน่วยที่ 5</div>
+        <h3>การวิเคราะห์โครงสร้างผลึก</h3>
+        <p>นำทฤษฎีมาใช้กับข้อมูลจริง หน่วยนี้แนะนำเครื่อง XRD การเตรียมตัวอย่าง การอ่านลวดลายเพื่อจำแนกเฟส การหาพารามิเตอร์แลตทิซและขนาดผลึก รวมถึงการใช้ซอฟต์แวร์จำลองโครงสร้างผลึก เพื่อแก้ปัญหาในงานผลิตจริง</p>
+      </div>
+      <a class="go" href="unit5.html">เข้าสู่หน่วยที่ 5 →</a>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">ST2072211 ผลิกศาสตร์ (Crystallography)</div>
+</footer>
+
+</body>
+</html>
