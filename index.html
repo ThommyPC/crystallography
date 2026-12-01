@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ST2072211 ผลิกศาสตร์ (Crystallography)</title>
+<title>ST2072211 ผลึกศาสตร์ (Crystallography)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
@@ -17,6 +17,8 @@
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 
   header{background:linear-gradient(135deg,#1c2f6b,#2f5bd3);color:#fff;padding:48px 0 40px}
+  header .org span{white-space:nowrap}
+  header .org{font-size:.92rem;opacity:.8;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.25)}
   header .code{opacity:.85;font-weight:600;letter-spacing:.5px}
   header h1{margin:4px 0 8px;font-size:2.1rem;line-height:1.25}
   header p{margin:0;max-width:760px;opacity:.92}
@@ -37,6 +39,9 @@
   .unit .go:hover{filter:brightness(1.08)}
 
   footer{margin-top:32px;padding:24px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+  footer p{margin:0 0 2px}
+  footer .f1{color:var(--ink);font-weight:600}
+  footer .note{margin-top:8px;font-size:.85rem;opacity:.85}
   @media (max-width:600px){header h1{font-size:1.6rem}body{font-size:16px}}
 </style>
 </head>
@@ -44,8 +49,9 @@
 
 <header>
   <div class="wrap">
-    <div class="code">ST2072211</div>
-    <h1>ผลิกศาสตร์ (Crystallography)</h1>
+    <div class="org"><span>สาขาวิชาวัสดุศาสตร์อุตสาหกรรม</span> · <span>คณะวิทยาศาสตร์และเทคโนโลยี</span> · <span>มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร</span></div>
+    <div class="code">รายวิชา ST2072211 · 3(3-0-6)</div>
+    <h1>ผลึกศาสตร์ (Crystallography)</h1>
     <p>วิชานี้เริ่มจากการจัดเรียงอะตอมในผลึก ต่อด้วยเรขาคณิตและสมมาตรของผลึก จากนั้นเรียนว่ารังสีเอกซ์เลี้ยวเบนจากผลึกอย่างไร และจบด้วยการใช้ข้อมูลการเลี้ยวเบนบอกโครงสร้างของวัสดุจริง</p>
   </div>
 </header>
@@ -110,7 +116,10 @@
 </main>
 
 <footer>
-  <div class="wrap">ST2072211 ผลิกศาสตร์ (Crystallography)</div>
+  <div class="wrap">
+    <p>ปรับปรุงเนื้อหาล่าสุด ธันวาคม 2569</p>
+    <p class="note">สื่อนี้ใช้เพื่อการเรียนการสอนในรายวิชาเท่านั้น</p>
+  </div>
 </footer>
 
 </body>
